@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th"><head>
+<title>กิจกรรมและเกียรติบัตร | ศิริประภา แสงศิริ</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:"#0B1F4B",gold:"#F5B800"},fontFamily:{sans:["Prompt","sans-serif"]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="activities.html" class="font-sans text-slate-800 bg-white">
+<header class="sticky top-0 z-40 bg-white shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-navy text-lg">ศิริประภา <span class="text-gold">.</span> Portfolio</a>
+    <!-- เมนูลิงก์ 5 หน้า (มุมขวาบน) -->
+    <nav class="hidden md:flex items-center gap-6 text-sm ml-auto">
+        <a href="index.html" class="text-slate-600 hover:text-navy py-1 transition">หน้าแรก</a>
+        <a href="about.html" class="text-slate-600 hover:text-navy py-1 transition">เกี่ยวกับฉัน</a>
+        <a href="projects.html" class="text-slate-600 hover:text-navy py-1 transition">ผลงาน</a>
+        <a href="activities.html" class="text-navy font-semibold border-b-2 border-gold py-1 transition">กิจกรรม & เกียรติบัตร</a>
+        <a href="contact.html" class="text-slate-600 hover:text-navy py-1 transition">ติดต่อ</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden ml-auto text-navy text-3xl leading-none" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobile-menu" class="hidden md:hidden px-4 pb-3 border-t text-sm text-right">
+        <a href="index.html" class="text-slate-600 hover:text-navy block py-2 transition">หน้าแรก</a>
+        <a href="about.html" class="text-slate-600 hover:text-navy block py-2 transition">เกี่ยวกับฉัน</a>
+        <a href="projects.html" class="text-slate-600 hover:text-navy block py-2 transition">ผลงาน</a>
+        <a href="activities.html" class="text-navy font-semibold border-b-2 border-gold block py-2 transition">กิจกรรม & เกียรติบัตร</a>
+        <a href="contact.html" class="text-slate-600 hover:text-navy block py-2 transition">ติดต่อ</a>
+  </nav>
+</header>
+
+<section class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="text-4xl font-bold text-navy">กิจกรรม <span class="text-gold">Gallery</span></h1>
+  <p class="text-slate-500 mt-1">คลิกที่รูปเพื่อขยายดู</p>
+  <div class="grid gap-4 grid-cols-2 md:grid-cols-3 mt-8">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" class="lb aspect-video w-full object-cover rounded-xl shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="เรียนรู้ในห้องเรียน" class="lb aspect-video w-full object-cover rounded-xl shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสา" class="lb aspect-video w-full object-cover rounded-xl shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="ทำงานเป็นทีม" class="lb aspect-video w-full object-cover rounded-xl shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="ค่ายผู้นำเยาวชน" class="lb aspect-video w-full object-cover rounded-xl shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="ศึกษาค้นคว้าที่ห้องสมุด" class="lb aspect-video w-full object-cover rounded-xl shadow hover:opacity-90 transition">
+  </div>
+</section>
+
+<section class="bg-yellow-50 py-14">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-navy">เกียรติบัตร <span class="text-gold">Certificates</span></h2>
+    <div class="grid gap-5 grid-cols-2 md:grid-cols-3 mt-8">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 1: images/cert-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรชนะเลิศโครงงานวิทยาศาสตร์" class="lb aspect-square w-full object-cover rounded-xl border-4 border-gold shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 2: images/cert-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรการแข่งขันโปรแกรมมิ่ง" class="lb aspect-square w-full object-cover rounded-xl border-4 border-gold shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 3: images/cert-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรผลการเรียนดีเด่น" class="lb aspect-square w-full object-cover rounded-xl border-4 border-gold shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 4: images/cert-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรผ่านการอบรมเชิงปฏิบัติการ" class="lb aspect-square w-full object-cover rounded-xl border-4 border-gold shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 5: images/cert-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรการแข่งขันตอบปัญหาวิชาการ" class="lb aspect-square w-full object-cover rounded-xl border-4 border-gold shadow hover:opacity-90 transition">
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรใบที่ 6: images/cert-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรจิตอาสา" class="lb aspect-square w-full object-cover rounded-xl border-4 border-gold shadow hover:opacity-90 transition">
+    </div>
+  </div>
+</section>
+
+<footer class="bg-navy text-white mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-bold text-lg text-gold">นางสาวศิริประภา แสงศิริ</p>
+      <p class="text-slate-300 mt-2">Portfolio สำหรับยื่นสมัครเข้าศึกษาต่อ TCAS รอบ Portfolio</p></div>
+    <div><p class="font-semibold mb-2">เมนู</p>
+      <ul class="space-y-1 text-slate-300">
+        <li><a class="hover:text-gold" href="index.html">หน้าแรก</a></li>
+        <li><a class="hover:text-gold" href="about.html">เกี่ยวกับฉัน</a></li>
+        <li><a class="hover:text-gold" href="projects.html">ผลงาน</a></li>
+        <li><a class="hover:text-gold" href="activities.html">กิจกรรม & เกียรติบัตร</a></li>
+        <li><a class="hover:text-gold" href="contact.html">ติดต่อ</a></li>
+      </ul></div>
+    <div><p class="font-semibold mb-2">ติดต่อ</p>
+      <p class="text-slate-300">siriprapa.s@example.com<br>081-234-5678</p></div>
+  </div>
+  <p class="text-center text-xs text-slate-400 border-t border-white/10 py-4">© 2026 Siriprapa Saengsiri. All rights reserved.</p>
+</footer>
+<script src="js/components.js"></script>
+</body></html>

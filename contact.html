@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th"><head>
+<title>ติดต่อ | ศิริประภา แสงศิริ</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:"#0B1F4B",gold:"#F5B800"},fontFamily:{sans:["Prompt","sans-serif"]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="contact.html" class="font-sans text-slate-800 bg-white">
+<header class="sticky top-0 z-40 bg-white shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-navy text-lg">ศิริประภา <span class="text-gold">.</span> Portfolio</a>
+    <!-- เมนูลิงก์ 5 หน้า (มุมขวาบน) -->
+    <nav class="hidden md:flex items-center gap-6 text-sm ml-auto">
+        <a href="index.html" class="text-slate-600 hover:text-navy py-1 transition">หน้าแรก</a>
+        <a href="about.html" class="text-slate-600 hover:text-navy py-1 transition">เกี่ยวกับฉัน</a>
+        <a href="projects.html" class="text-slate-600 hover:text-navy py-1 transition">ผลงาน</a>
+        <a href="activities.html" class="text-slate-600 hover:text-navy py-1 transition">กิจกรรม & เกียรติบัตร</a>
+        <a href="contact.html" class="text-navy font-semibold border-b-2 border-gold py-1 transition">ติดต่อ</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden ml-auto text-navy text-3xl leading-none" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobile-menu" class="hidden md:hidden px-4 pb-3 border-t text-sm text-right">
+        <a href="index.html" class="text-slate-600 hover:text-navy block py-2 transition">หน้าแรก</a>
+        <a href="about.html" class="text-slate-600 hover:text-navy block py-2 transition">เกี่ยวกับฉัน</a>
+        <a href="projects.html" class="text-slate-600 hover:text-navy block py-2 transition">ผลงาน</a>
+        <a href="activities.html" class="text-slate-600 hover:text-navy block py-2 transition">กิจกรรม & เกียรติบัตร</a>
+        <a href="contact.html" class="text-navy font-semibold border-b-2 border-gold block py-2 transition">ติดต่อ</a>
+  </nav>
+</header>
+
+<section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-12">
+  <div>
+    <h1 class="text-4xl font-bold text-navy">ติดต่อ<span class="text-gold">ฉัน</span></h1>
+    <ul class="mt-6 space-y-3 text-slate-700">
+      <li>📧 siriprapa.s@example.com</li>
+      <li>📱 081-234-5678</li>
+      <li>💬 Line ID: @siriprapa</li>
+      <li>📷 Instagram: @siriprapa.s</li>
+    </ul>
+    <div class="grid grid-cols-2 gap-6 mt-8 max-w-sm text-center">
+      <div>
+        <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qr-line.png (QR ตัวอย่างสร้างจาก api.qrserver.com) -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~siriprapa" alt="QR Code Line" class="aspect-square w-full object-cover rounded-xl border-4 border-gold p-1">
+        <p class="text-sm mt-2 text-navy font-medium">Line</p>
+      </div>
+      <div>
+        <!-- เปลี่ยนเป็น QR Code Instagram ของคุณ: images/qr-ig.png (QR ตัวอย่างสร้างจาก api.qrserver.com) -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://instagram.com/siriprapa.s" alt="QR Code Instagram" class="aspect-square w-full object-cover rounded-xl border-4 border-gold p-1">
+        <p class="text-sm mt-2 text-navy font-medium">Instagram</p>
+      </div>
+    </div>
+  </div>
+
+  <form id="contact-form" class="bg-slate-50 rounded-2xl p-6 shadow space-y-4 self-start">
+    <h2 class="text-xl font-semibold text-navy">ส่งข้อความถึงฉัน</h2>
+    <div><label class="text-sm text-slate-600">ชื่อ</label>
+      <input required type="text" class="w-full mt-1 rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold"></div>
+    <div><label class="text-sm text-slate-600">อีเมล</label>
+      <input required type="email" class="w-full mt-1 rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold"></div>
+    <div><label class="text-sm text-slate-600">ข้อความ</label>
+      <textarea required rows="5" class="w-full mt-1 rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gold"></textarea></div>
+    <button type="submit" class="w-full py-3 rounded-full bg-navy text-white font-medium hover:bg-gold hover:text-navy transition">ส่งข้อความ</button>
+    <p id="form-msg" class="hidden text-center text-green-600 text-sm">✅ ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ</p>
+  </form>
+</section>
+
+<footer class="bg-navy text-white mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-bold text-lg text-gold">นางสาวศิริประภา แสงศิริ</p>
+      <p class="text-slate-300 mt-2">Portfolio สำหรับยื่นสมัครเข้าศึกษาต่อ TCAS รอบ Portfolio</p></div>
+    <div><p class="font-semibold mb-2">เมนู</p>
+      <ul class="space-y-1 text-slate-300">
+        <li><a class="hover:text-gold" href="index.html">หน้าแรก</a></li>
+        <li><a class="hover:text-gold" href="about.html">เกี่ยวกับฉัน</a></li>
+        <li><a class="hover:text-gold" href="projects.html">ผลงาน</a></li>
+        <li><a class="hover:text-gold" href="activities.html">กิจกรรม & เกียรติบัตร</a></li>
+        <li><a class="hover:text-gold" href="contact.html">ติดต่อ</a></li>
+      </ul></div>
+    <div><p class="font-semibold mb-2">ติดต่อ</p>
+      <p class="text-slate-300">siriprapa.s@example.com<br>081-234-5678</p></div>
+  </div>
+  <p class="text-center text-xs text-slate-400 border-t border-white/10 py-4">© 2026 Siriprapa Saengsiri. All rights reserved.</p>
+</footer>
+<script src="js/components.js"></script>
+<script>
+  // ตัวอย่างเท่านั้น: ยังไม่ได้ส่งข้อมูลไปที่เซิร์ฟเวอร์ (ดูวิธีเชื่อม Formspree ในคำอธิบาย)
+  document.getElementById('contact-form').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('form-msg').classList.remove('hidden');
+    e.target.reset();
+  });
+</script>
+</body></html>
